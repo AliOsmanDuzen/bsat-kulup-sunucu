@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ali kulup 4096 Dec 14 21:44 /srv/kulup
+kulup:x:1001:ali
