@@ -1,0 +1,2 @@
+*/5 * * * * /home/ali/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 ali ali 542 Dec 14 22:10 duyuru.sh
