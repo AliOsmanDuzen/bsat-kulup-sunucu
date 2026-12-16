@@ -1,0 +1,11 @@
+Dec 14 22:25:18 DESKTOP-TNT6AQA systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 14 22:25:18 DESKTOP-TNT6AQA systemd[1]: nginx.service: Deactivated successfully.
+Dec 14 22:25:18 DESKTOP-TNT6AQA systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+-- Boot ec33bbafabd144cb8eae60711eece4e1 --
+Dec 16 19:07:52 DESKTOP-TNT6AQA systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 16 19:07:52 DESKTOP-TNT6AQA systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [14/Dec/2026:22:18:39 +0300] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [14/Dec/2026:22:18:41 +0300] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [14/Dec/2026:22:21:18 +0300] "GET / HTTP/1.1" 200 307 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [16/Dec/2026:19:10:26 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [16/Dec/2026:19:12:40 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
